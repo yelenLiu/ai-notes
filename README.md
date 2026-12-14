@@ -22,6 +22,4 @@
 
 ## 关于
 
-部分文章也会同步分享到小红书、抖音等平台，GitHub 保留完整原文及修订记录。
-
-欢迎通过 Issue 交流、讨论和指正。
+欢迎在 [Issues](https://github.com/yelenLiu/ai-notes/issues) 交流或指正。
