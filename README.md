@@ -10,6 +10,10 @@
 
 **记忆机制**
 
+- [有了 AGENTS.md，还需要记忆吗？](agent/memory/agents-md-and-memory.md) · 2026-12-14
+
+  从 Pi 的跨仓库开发和搜索插件实践出发，讨论哪些经验该写进规则、知识库和 Skills，哪些可以交给工具或自动记忆。
+
 - [主流 AI Agent 的记忆机制与设计取舍](agent/memory/memory-mechanisms.md) · 2026-12-13
 
   对比 Claude Code、Codex、GitHub Copilot 和 OpenClaw 如何积累经验、按需读取记忆，以及发现和纠正过期信息。
