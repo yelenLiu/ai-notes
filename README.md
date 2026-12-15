@@ -14,6 +14,12 @@
 
 ### Agent
 
+**我的 AI 工作流**
+
+- [如何搭建自己的 AI Agent 工作环境](agent/coding-workflow/overview.md) · 2026-12-15
+
+  本文介绍如何用 `AGENTS.md` 管理长期规则，用 Skill 搭建知识库、复用工作流程，用 Hook 在特定操作前自动执行检查。
+
 **记忆机制**
 
 - [有了 AGENTS.md，还需要记忆吗？](agent/memory/agents-md-and-memory.md) · 2026-12-14
