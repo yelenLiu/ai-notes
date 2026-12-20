@@ -28,7 +28,9 @@
 
 - [主流 AI Agent 的记忆机制与设计取舍](agent/memory/memory-mechanisms.md) · 2026-12-13
 
-  对比 Claude Code、Codex、GitHub Copilot 和 OpenClaw 如何积累经验、按需读取记忆，以及发现和纠正过期信息。
+  从记忆与遗忘的关系出发，对比 Claude Code、Codex、GitHub Copilot 和 OpenClaw 如何筛选、归纳、核验和使用过去的经验。
+
+  2026-12-20 修订，新增四款 Agent 的设计取舍对照图，附录保留 Codex 本地记忆 V2 的读写时机分析。
 
   2026-12-14 修订，澄清 Codex 触发后台整理与读取摘要的时机，补充 OpenClaw 整理长期记忆的三个阶段。
 
